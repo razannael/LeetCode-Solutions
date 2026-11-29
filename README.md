@@ -563,6 +563,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/razannael/LeetCode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/razannael/LeetCode-Solutions/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/razannael/LeetCode-Solutions/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/razannael/LeetCode-Solutions/tree/main/2043-simple-bank-system/) | Medium |
@@ -1011,6 +1012,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/razannael/LeetCode-Solutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1660-correct-a-binary-tree/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/razannael/LeetCode-Solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/razannael/LeetCode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/razannael/LeetCode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -1041,6 +1043,7 @@
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/razannael/LeetCode-Solutions/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/razannael/LeetCode-Solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/razannael/LeetCode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/razannael/LeetCode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -1075,6 +1078,7 @@
 | [1631-path-with-minimum-effort](https://github.com/razannael/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1660-correct-a-binary-tree/) | Medium |
 | [1730-shortest-path-to-get-food](https://github.com/razannael/LeetCode-Solutions/tree/main/1730-shortest-path-to-get-food/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1765-map-of-highest-peak](https://github.com/razannael/LeetCode-Solutions/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/razannael/LeetCode-Solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/razannael/LeetCode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -1129,6 +1133,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/razannael/LeetCode-Solutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1660-correct-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1660-correct-a-binary-tree/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/razannael/LeetCode-Solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/razannael/LeetCode-Solutions/tree/main/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/razannael/LeetCode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -1581,8 +1586,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 ## Lowest Common Ancestor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
+| [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
