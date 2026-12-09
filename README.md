@@ -350,6 +350,7 @@
 | [0482-license-key-formatting](https://github.com/razannael/LeetCode-Solutions/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/razannael/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0686-repeated-string-match](https://github.com/razannael/LeetCode-Solutions/tree/main/0686-repeated-string-match/) | Medium |
@@ -562,6 +563,7 @@
 | [0531-lonely-pixel-i](https://github.com/razannael/LeetCode-Solutions/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/razannael/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0645-set-mismatch](https://github.com/razannael/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0666-path-sum-iv](https://github.com/razannael/LeetCode-Solutions/tree/main/0666-path-sum-iv/) | Medium |
@@ -913,6 +915,7 @@
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/razannael/LeetCode-Solutions/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0432-all-oone-data-structure](https://github.com/razannael/LeetCode-Solutions/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0460-lfu-cache](https://github.com/razannael/LeetCode-Solutions/tree/main/0460-lfu-cache/) | Hard |
+| [0588-design-in-memory-file-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0622-design-circular-queue](https://github.com/razannael/LeetCode-Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
@@ -958,6 +961,7 @@
 | [0295-find-median-from-data-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/razannael/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0588-design-in-memory-file-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0645-set-mismatch](https://github.com/razannael/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/razannael/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/razannael/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
@@ -1201,6 +1205,7 @@
 | [0014-longest-common-prefix](https://github.com/razannael/LeetCode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0139-word-break](https://github.com/razannael/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0440-k-th-smallest-in-lexicographical-order](https://github.com/razannael/LeetCode-Solutions/tree/main/0440-k-th-smallest-in-lexicographical-order/) | Hard |
+| [0588-design-in-memory-file-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0588-design-in-memory-file-system/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/razannael/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/razannael/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [1032-stream-of-characters](https://github.com/razannael/LeetCode-Solutions/tree/main/1032-stream-of-characters/) | Hard |
