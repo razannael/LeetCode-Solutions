@@ -168,6 +168,7 @@
 | [2196-create-binary-tree-from-descriptions](https://github.com/razannael/LeetCode-Solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2256-minimum-average-difference](https://github.com/razannael/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/razannael/LeetCode-Solutions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/razannael/LeetCode-Solutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2361-minimum-costs-using-the-train-line](https://github.com/razannael/LeetCode-Solutions/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
 | [2439-minimize-maximum-of-array](https://github.com/razannael/LeetCode-Solutions/tree/main/2439-minimize-maximum-of-array/) | Medium |
@@ -382,6 +383,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/razannael/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2223-sum-of-scores-of-built-strings](https://github.com/razannael/LeetCode-Solutions/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/razannael/LeetCode-Solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/razannael/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/razannael/LeetCode-Solutions/tree/main/2573-find-the-string-with-lcp/) | Hard |
@@ -584,6 +586,7 @@
 | [2048-next-greater-numerically-balanced-number](https://github.com/razannael/LeetCode-Solutions/tree/main/2048-next-greater-numerically-balanced-number/) | Medium |
 | [2080-range-frequency-queries](https://github.com/razannael/LeetCode-Solutions/tree/main/2080-range-frequency-queries/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/razannael/LeetCode-Solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2488-count-subarrays-with-median-k](https://github.com/razannael/LeetCode-Solutions/tree/main/2488-count-subarrays-with-median-k/) | Hard |
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/razannael/LeetCode-Solutions/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 | [2540-minimum-common-value](https://github.com/razannael/LeetCode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
@@ -1271,6 +1274,7 @@
 | [0796-rotate-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0796-rotate-string/) | Easy |
 | [1392-longest-happy-prefix](https://github.com/razannael/LeetCode-Solutions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [2223-sum-of-scores-of-built-strings](https://github.com/razannael/LeetCode-Solutions/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Sweep Line
 | Problem Name | Difficulty |
 | ------- | ------- |
