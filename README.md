@@ -812,6 +812,7 @@
 | [0788-rotated-digits](https://github.com/razannael/LeetCode-Solutions/tree/main/0788-rotated-digits/) | Medium |
 | [0812-largest-triangle-area](https://github.com/razannael/LeetCode-Solutions/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/razannael/LeetCode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
+| [0858-mirror-reflection](https://github.com/razannael/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [0877-stone-game](https://github.com/razannael/LeetCode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [0883-projection-area-of-3d-shapes](https://github.com/razannael/LeetCode-Solutions/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [0913-cat-and-mouse](https://github.com/razannael/LeetCode-Solutions/tree/main/0913-cat-and-mouse/) | Hard |
@@ -1257,6 +1258,7 @@
 | [0223-rectangle-area](https://github.com/razannael/LeetCode-Solutions/tree/main/0223-rectangle-area/) | Medium |
 | [0812-largest-triangle-area](https://github.com/razannael/LeetCode-Solutions/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/razannael/LeetCode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
+| [0858-mirror-reflection](https://github.com/razannael/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [0883-projection-area-of-3d-shapes](https://github.com/razannael/LeetCode-Solutions/tree/main/0883-projection-area-of-3d-shapes/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/razannael/LeetCode-Solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/razannael/LeetCode-Solutions/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
@@ -1285,6 +1287,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/razannael/LeetCode-Solutions/tree/main/0204-count-primes/) | Medium |
+| [0858-mirror-reflection](https://github.com/razannael/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [0952-largest-component-size-by-common-factor](https://github.com/razannael/LeetCode-Solutions/tree/main/0952-largest-component-size-by-common-factor/) | Hard |
 | [1201-ugly-number-iii](https://github.com/razannael/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/razannael/LeetCode-Solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
@@ -1600,6 +1603,7 @@
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0858-mirror-reflection](https://github.com/razannael/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [1201-ugly-number-iii](https://github.com/razannael/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/razannael/LeetCode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1998-gcd-sort-of-an-array](https://github.com/razannael/LeetCode-Solutions/tree/main/1998-gcd-sort-of-an-array/) | Hard |
@@ -1640,6 +1644,7 @@
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0858-mirror-reflection](https://github.com/razannael/LeetCode-Solutions/tree/main/0858-mirror-reflection/) | Medium |
 | [1201-ugly-number-iii](https://github.com/razannael/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
