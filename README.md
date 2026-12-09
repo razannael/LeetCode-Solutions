@@ -1232,6 +1232,7 @@
 | [1280-students-and-examinations](https://github.com/razannael/LeetCode-Solutions/tree/main/1280-students-and-examinations/) | Easy |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/razannael/LeetCode-Solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1341-movie-rating](https://github.com/razannael/LeetCode-Solutions/tree/main/1341-movie-rating/) | Medium |
+| [1532-the-most-recent-three-orders](https://github.com/razannael/LeetCode-Solutions/tree/main/1532-the-most-recent-three-orders/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/razannael/LeetCode-Solutions/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
