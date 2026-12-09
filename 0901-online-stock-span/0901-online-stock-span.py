@@ -1,17 +1,19 @@
 class StockSpanner:
 
     def __init__(self):
-        self.spans = []
-        self.prices = []
+        self.stack = [] # will hold (price, span)
+        
 
     def next(self, price: int) -> int:
         span = 1
-        while self.prices and price >= self.prices[-1]:
-            span += self.spans.pop()
-            self.prices.pop()
-        self.prices.append(price)
-        self.spans.append(span)
+
+        while self.stack and self.stack[-1][0] <= price:
+            span += self.stack.pop()[1]
+
+        self.stack.append((price, span))
         return span
+
+        
 
 
 # Your StockSpanner object will be instantiated and called as such:
