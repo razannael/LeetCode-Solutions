@@ -1,3 +1,4 @@
+# Write your MySQL query statement below
 WITH RECURSIVE
     -- Hierarchy_levels
 cte AS (    
