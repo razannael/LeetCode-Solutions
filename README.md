@@ -148,6 +148,7 @@
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/razannael/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/razannael/LeetCode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/razannael/LeetCode-Solutions/tree/main/1887-reduction-operations-to-make-the-array-elements-equal/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/razannael/LeetCode-Solutions/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1914-cyclically-rotating-a-grid](https://github.com/razannael/LeetCode-Solutions/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1929-concatenation-of-array](https://github.com/razannael/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/razannael/LeetCode-Solutions/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
@@ -585,6 +586,7 @@
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/razannael/LeetCode-Solutions/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/razannael/LeetCode-Solutions/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1980-find-unique-binary-string](https://github.com/razannael/LeetCode-Solutions/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/razannael/LeetCode-Solutions/tree/main/2043-simple-bank-system/) | Medium |
 | [2048-next-greater-numerically-balanced-number](https://github.com/razannael/LeetCode-Solutions/tree/main/2048-next-greater-numerically-balanced-number/) | Medium |
@@ -887,6 +889,7 @@
 | [1642-furthest-building-you-can-reach](https://github.com/razannael/LeetCode-Solutions/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/razannael/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/razannael/LeetCode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/razannael/LeetCode-Solutions/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/razannael/LeetCode-Solutions/tree/main/2093-minimum-cost-to-reach-city-with-discounts/) | Medium |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/razannael/LeetCode-Solutions/tree/main/2203-minimum-weighted-subgraph-with-the-required-paths/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/razannael/LeetCode-Solutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -921,6 +924,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/razannael/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1476-subrectangle-queries](https://github.com/razannael/LeetCode-Solutions/tree/main/1476-subrectangle-queries/) | Medium |
 | [1622-fancy-sequence](https://github.com/razannael/LeetCode-Solutions/tree/main/1622-fancy-sequence/) | Hard |
+| [1912-design-movie-rental-system](https://github.com/razannael/LeetCode-Solutions/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2043-simple-bank-system](https://github.com/razannael/LeetCode-Solutions/tree/main/2043-simple-bank-system/) | Medium |
 | [2080-range-frequency-queries](https://github.com/razannael/LeetCode-Solutions/tree/main/2080-range-frequency-queries/) | Medium |
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/razannael/LeetCode-Solutions/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
@@ -1211,6 +1215,7 @@
 | [0715-range-module](https://github.com/razannael/LeetCode-Solutions/tree/main/0715-range-module/) | Hard |
 | [0731-my-calendar-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0731-my-calendar-ii/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/razannael/LeetCode-Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [1912-design-movie-rental-system](https://github.com/razannael/LeetCode-Solutions/tree/main/1912-design-movie-rental-system/) | Hard |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
