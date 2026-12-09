@@ -348,6 +348,7 @@
 | [0482-license-key-formatting](https://github.com/razannael/LeetCode-Solutions/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/razannael/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0686-repeated-string-match](https://github.com/razannael/LeetCode-Solutions/tree/main/0686-repeated-string-match/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/razannael/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -559,6 +560,7 @@
 | [0531-lonely-pixel-i](https://github.com/razannael/LeetCode-Solutions/tree/main/0531-lonely-pixel-i/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/razannael/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
+| [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0645-set-mismatch](https://github.com/razannael/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0666-path-sum-iv](https://github.com/razannael/LeetCode-Solutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/razannael/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -907,6 +909,7 @@
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/razannael/LeetCode-Solutions/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0432-all-oone-data-structure](https://github.com/razannael/LeetCode-Solutions/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0460-lfu-cache](https://github.com/razannael/LeetCode-Solutions/tree/main/0460-lfu-cache/) | Hard |
+| [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0715-range-module](https://github.com/razannael/LeetCode-Solutions/tree/main/0715-range-module/) | Hard |
 | [0731-my-calendar-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0731-my-calendar-ii/) | Medium |
@@ -1199,6 +1202,7 @@
 | ------- | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/razannael/LeetCode-Solutions/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 | [0493-reverse-pairs](https://github.com/razannael/LeetCode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
+| [0635-design-log-storage-system](https://github.com/razannael/LeetCode-Solutions/tree/main/0635-design-log-storage-system/) | Medium |
 | [0715-range-module](https://github.com/razannael/LeetCode-Solutions/tree/main/0715-range-module/) | Hard |
 | [0731-my-calendar-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0731-my-calendar-ii/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/razannael/LeetCode-Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
