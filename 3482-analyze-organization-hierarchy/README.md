@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/analyze-organization-hierarchy">3482. Analyze Organization Hierarchy</a></h2><h3>Hard</h3><hr><p>Table: <code>Employees</code></p>
+<h2><a href="https://leetcode.com/quest/database-quest/quiz/analyze-organization-hierarchy/?envType=problem-list-v2&envId=db-db5-assignment">3482. Analyze Organization Hierarchy</a></h2><h3>Hard</h3><hr><p>Table: <code>Employees</code></p>
 
 <pre>
 +----------------+---------+
