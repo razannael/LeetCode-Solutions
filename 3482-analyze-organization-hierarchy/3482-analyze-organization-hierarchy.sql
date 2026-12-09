@@ -1,26 +1,58 @@
-# Write your MySQL query statement below
-with recursive Hierarchy as (
-    select employee_id,employee_name,manager_id,salary,1 as level 
-    from employees where manager_id is null
-    union all
-    select e.employee_id,e.employee_name,e.manager_id,e.salary,h.level+1
-    from employees e join Hierarchy h on e.manager_id = h.employee_id
+WITH RECURSIVE
+    -- Hierarchy_levels
+cte AS (    
+    SELECT              -- Anchor Member
+        employee_id,
+        employee_name,
+        1 AS level
+    FROM Employees
+    WHERE manager_id IS NULL
+
+        UNION ALL
+
+    SELECT              -- Recursive Member
+        e.employee_id,
+        e.employee_name,
+        c.level + 1 AS level
+    FROM Employees e
+    JOIN cte c
+        ON e.manager_id = c.employee_id
 ),
-Subordinates as (
-    select manager_id,employee_id as subordinate_id from employees 
-    where manager_id is not null
-    union all 
-    select s.manager_id,e.employee_id from subordinates s
-    join employees e on e.manager_id = s.subordinate_id
+    -- (manager, employee) pairs
+cte1 AS (   
+    SELECT              -- Anchor Member
+        employee_id AS manager_id,
+        employee_id,
+        salary
+    FROM Employees 
+
+        UNION ALL
+
+    SELECT              -- Recursive Member
+        c1.manager_id,
+        e.employee_id,
+        e.salary
+    FROM cte1 c1
+    JOIN Employees e
+        ON c1.employee_id = e.manager_id
 ),
-ManagerStats as (
-    select s.manager_id,COUNT(*) as team_size, SUM(e.salary) as team_salary
-    from subordinates s join employees e on s.subordinate_id = e.employee_id
-    group by s.manager_id
-),
-FinalResult as (
-    select h.employee_id,h.employee_name,h.level,COALESCE(ms.team_size,0)as team_size,
-    h.salary + COALESCE(ms.team_salary,0) as budget from Hierarchy h left join
-    ManagerStats ms on h.employee_id = ms.manager_id
+    -- basic aggregation
+cte2 AS (
+    SELECT 
+        c.manager_id AS employee_id,
+        COUNT(*) - 1 AS team_size,
+        SUM(c.salary) AS budget
+    FROM cte1 c
+    GROUP BY 1
 )
-select * from finalResult order by level ASC,budget desc,employee_name ASC;
+SELECT
+    c.employee_id,
+    c.employee_name,
+    c.level,
+    c2.team_size,
+    c2.budget
+FROM cte2 c2
+LEFT JOIN cte c
+    ON c.employee_id = c2.employee_id
+ORDER BY 3, 5 DESC, 2;
+
