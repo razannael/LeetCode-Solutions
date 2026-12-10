@@ -1075,6 +1075,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/razannael/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/razannael/LeetCode-Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/razannael/LeetCode-Solutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0687-longest-univalue-path](https://github.com/razannael/LeetCode-Solutions/tree/main/0687-longest-univalue-path/) | Medium |
@@ -1101,6 +1102,7 @@
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0463-island-perimeter](https://github.com/razannael/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
 | [0666-path-sum-iv](https://github.com/razannael/LeetCode-Solutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0687-longest-univalue-path](https://github.com/razannael/LeetCode-Solutions/tree/main/0687-longest-univalue-path/) | Medium |
@@ -1209,6 +1211,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/razannael/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/razannael/LeetCode-Solutions/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0666-path-sum-iv](https://github.com/razannael/LeetCode-Solutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0687-longest-univalue-path](https://github.com/razannael/LeetCode-Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -1624,6 +1627,7 @@
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0687-longest-univalue-path](https://github.com/razannael/LeetCode-Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Sqrt Decomposition
