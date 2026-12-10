@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/reorder-list">143. Reorder List</a></h2><h3>Medium</h3><hr><p>You are given the head of a singly linked-list. The list can be represented as:</p>
+<h2><a href="https://leetcode.com/quest/data-structures-and-algorithms-quest/quiz/reorder-list/?envType=problem-list-v2&envId=dsa-recursion-maze-assignment-ii">143. Reorder List</a></h2><h3>Medium</h3><hr><p>You are given the head of a singly linked-list. The list can be represented as:</p>
 
 <pre>
 L<sub>0</sub> &rarr; L<sub>1</sub> &rarr; &hellip; &rarr; L<sub>n - 1</sub> &rarr; L<sub>n</sub>
