@@ -785,6 +785,7 @@
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/razannael/LeetCode-Solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/razannael/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0841-keys-and-rooms](https://github.com/razannael/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0913-cat-and-mouse](https://github.com/razannael/LeetCode-Solutions/tree/main/0913-cat-and-mouse/) | Hard |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/razannael/LeetCode-Solutions/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/razannael/LeetCode-Solutions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
@@ -1105,6 +1106,7 @@
 | [0687-longest-univalue-path](https://github.com/razannael/LeetCode-Solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0743-network-delay-time](https://github.com/razannael/LeetCode-Solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/razannael/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [0841-keys-and-rooms](https://github.com/razannael/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/razannael/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/razannael/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1236-web-crawler](https://github.com/razannael/LeetCode-Solutions/tree/main/1236-web-crawler/) | Medium |
@@ -1142,6 +1144,7 @@
 | [0743-network-delay-time](https://github.com/razannael/LeetCode-Solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/razannael/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0815-bus-routes](https://github.com/razannael/LeetCode-Solutions/tree/main/0815-bus-routes/) | Hard |
+| [0841-keys-and-rooms](https://github.com/razannael/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/razannael/LeetCode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1129-shortest-path-with-alternating-colors](https://github.com/razannael/LeetCode-Solutions/tree/main/1129-shortest-path-with-alternating-colors/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/razannael/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
