@@ -418,6 +418,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/razannael/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2223-sum-of-scores-of-built-strings](https://github.com/razannael/LeetCode-Solutions/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/razannael/LeetCode-Solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/razannael/LeetCode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -526,6 +527,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/razannael/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/razannael/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/razannael/LeetCode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/razannael/LeetCode-Solutions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2361-minimum-costs-using-the-train-line](https://github.com/razannael/LeetCode-Solutions/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
 | [2439-minimize-maximum-of-array](https://github.com/razannael/LeetCode-Solutions/tree/main/2439-minimize-maximum-of-array/) | Medium |
@@ -637,6 +639,7 @@
 | [2048-next-greater-numerically-balanced-number](https://github.com/razannael/LeetCode-Solutions/tree/main/2048-next-greater-numerically-balanced-number/) | Medium |
 | [2080-range-frequency-queries](https://github.com/razannael/LeetCode-Solutions/tree/main/2080-range-frequency-queries/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/razannael/LeetCode-Solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/razannael/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/razannael/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/razannael/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2488-count-subarrays-with-median-k](https://github.com/razannael/LeetCode-Solutions/tree/main/2488-count-subarrays-with-median-k/) | Hard |
