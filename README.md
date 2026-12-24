@@ -864,6 +864,7 @@
 | [0263-ugly-number](https://github.com/razannael/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0273-integer-to-english-words](https://github.com/razannael/LeetCode-Solutions/tree/main/0273-integer-to-english-words/) | Hard |
 | [0292-nim-game](https://github.com/razannael/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/razannael/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/razannael/LeetCode-Solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/razannael/LeetCode-Solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/razannael/LeetCode-Solutions/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
@@ -1739,6 +1740,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/razannael/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/razannael/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
