@@ -50,6 +50,7 @@
 | [0221-maximal-square](https://github.com/razannael/LeetCode-Solutions/tree/main/0221-maximal-square/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/razannael/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/razannael/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0281-zigzag-iterator](https://github.com/razannael/LeetCode-Solutions/tree/main/0281-zigzag-iterator/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/razannael/LeetCode-Solutions/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/razannael/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -270,6 +271,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/razannael/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0135-candy](https://github.com/razannael/LeetCode-Solutions/tree/main/0135-candy/) | Hard |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/razannael/LeetCode-Solutions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0860-lemonade-change](https://github.com/razannael/LeetCode-Solutions/tree/main/0860-lemonade-change/) | Easy |
@@ -696,6 +698,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/razannael/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/razannael/LeetCode-Solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/razannael/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0731-my-calendar-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0731-my-calendar-ii/) | Medium |
@@ -941,6 +944,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/razannael/LeetCode-Solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0215-kth-largest-element-in-an-array](https://github.com/razannael/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/razannael/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/razannael/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/razannael/LeetCode-Solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
@@ -1024,6 +1028,7 @@
 | [0147-insertion-sort-list](https://github.com/razannael/LeetCode-Solutions/tree/main/0147-insertion-sort-list/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/razannael/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/razannael/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/razannael/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0436-find-right-interval](https://github.com/razannael/LeetCode-Solutions/tree/main/0436-find-right-interval/) | Medium |
@@ -1095,6 +1100,7 @@
 | [0125-valid-palindrome](https://github.com/razannael/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/razannael/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/razannael/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
+| [0253-meeting-rooms-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/razannael/LeetCode-Solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0408-valid-word-abbreviation](https://github.com/razannael/LeetCode-Solutions/tree/main/0408-valid-word-abbreviation/) | Easy |
 | [0481-magical-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0481-magical-string/) | Medium |
