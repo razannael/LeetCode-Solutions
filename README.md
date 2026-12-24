@@ -1154,6 +1154,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/razannael/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0339-nested-list-weight-sum](https://github.com/razannael/LeetCode-Solutions/tree/main/0339-nested-list-weight-sum/) | Medium |
 | [0364-nested-list-weight-sum-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/razannael/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
@@ -1199,6 +1200,7 @@
 | [0127-word-ladder](https://github.com/razannael/LeetCode-Solutions/tree/main/0127-word-ladder/) | Hard |
 | [0200-number-of-islands](https://github.com/razannael/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0339-nested-list-weight-sum](https://github.com/razannael/LeetCode-Solutions/tree/main/0339-nested-list-weight-sum/) | Medium |
 | [0364-nested-list-weight-sum-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/razannael/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
