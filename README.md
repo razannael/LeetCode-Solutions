@@ -1154,6 +1154,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/razannael/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0364-nested-list-weight-sum-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/razannael/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -1198,6 +1199,7 @@
 | [0127-word-ladder](https://github.com/razannael/LeetCode-Solutions/tree/main/0127-word-ladder/) | Hard |
 | [0200-number-of-islands](https://github.com/razannael/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/razannael/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0364-nested-list-weight-sum-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/razannael/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0582-kill-process](https://github.com/razannael/LeetCode-Solutions/tree/main/0582-kill-process/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/razannael/LeetCode-Solutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
@@ -1465,6 +1467,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/razannael/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/razannael/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/razannael/LeetCode-Solutions/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0364-nested-list-weight-sum-ii](https://github.com/razannael/LeetCode-Solutions/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0394-decode-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0536-construct-binary-tree-from-string](https://github.com/razannael/LeetCode-Solutions/tree/main/0536-construct-binary-tree-from-string/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/razannael/LeetCode-Solutions/tree/main/0636-exclusive-time-of-functions/) | Medium |
