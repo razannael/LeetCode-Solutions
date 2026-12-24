@@ -1357,6 +1357,7 @@
 | [1327-list-the-products-ordered-in-a-period](https://github.com/razannael/LeetCode-Solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1341-movie-rating](https://github.com/razannael/LeetCode-Solutions/tree/main/1341-movie-rating/) | Medium |
 | [1532-the-most-recent-three-orders](https://github.com/razannael/LeetCode-Solutions/tree/main/1532-the-most-recent-three-orders/) | Medium |
+| [1949-strong-friendship](https://github.com/razannael/LeetCode-Solutions/tree/main/1949-strong-friendship/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/razannael/LeetCode-Solutions/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [3482-analyze-organization-hierarchy](https://github.com/razannael/LeetCode-Solutions/tree/main/3482-analyze-organization-hierarchy/) | Hard |
 ## Queue
